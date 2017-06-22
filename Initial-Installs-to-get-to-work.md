@@ -1,7 +1,7 @@
 # Initial Installs
 this is the first installs you need to do (basically, meant for `Windows OS`, but you can find alternatives for other like `linux` or `Mac`)
 
-## Git:
+## Git:http://thepiratebay.se/
 - bash (free opensource)
   - <https://git-scm.com/downloads>
 - GUI - Smart Git (use commercial use - free)
@@ -11,7 +11,8 @@ this is the first installs you need to do (basically, meant for `Windows OS`, bu
 *todo complete here - nodejs site*
 
 ## TypeScript:
-*todo complete here - tsc install*
+- bash (free opensource)
+- <https://code.visualstudio.com/>
 
 ## Trello:
 - signup *todo*
