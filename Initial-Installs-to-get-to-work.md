@@ -11,8 +11,8 @@ this is the first installs you need to do (basically, meant for `Windows OS`, bu
 *todo complete here - nodejs site*
 
 ## TypeScript:
-- bash (free opensource)
-- <https://code.visualstudio.com/>
+- VS Code
+  - <https://code.visualstudio.com/>
 
 ## Trello:
 - signup *todo*
